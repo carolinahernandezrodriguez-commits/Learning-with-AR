@@ -3,9 +3,20 @@ using UnityEngine.SceneManagement;
 
 public class MenuHandler : MonoBehaviour
 {
-    public void GoHome()
+
+    public void GoSelect()
     {
-        SceneManager.LoadScene("MainMenu");
+        SceneManager.LoadScene("SelectPlayMode");
+    }
+
+    public void GoScape()
+    {
+        SceneManager.LoadScene("ScapeRoom");
+    }
+
+    public void GoScan()
+    {
+        SceneManager.LoadScene("ScanGameScene");
     }
 
     public void GoCredits()
@@ -15,6 +26,6 @@ public class MenuHandler : MonoBehaviour
 
     public void GoMainScene()
     {
-        SceneManager.LoadScene("SampleScene");
+        SceneManager.LoadScene("MainMenu");
     }
 }
