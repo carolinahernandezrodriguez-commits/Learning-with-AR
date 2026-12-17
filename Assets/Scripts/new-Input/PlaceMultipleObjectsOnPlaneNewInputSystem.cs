@@ -71,6 +71,14 @@ public class PlaceMultipleObjectsOnPlaneNewInputSystem : MonoBehaviour
 
     void OnPress(Vector3 position)
     {
+        // Solo se puede colocar mientras el juego esta en estado "Colocando".
+        if (ScapeGameManager.Instance != null && ScapeGameManager.Instance.State != GameState.Placing)
+            return;
+
+        // Si el toque es sobre un boton de la UI, no se coloca nada.
+        if (UIHelper.IsPointerOverUI(position))
+            return;
+
         // Check if the raycast hit any trackables.
         if (aRRaycastManager.Raycast(position, hits, TrackableType.PlaneWithinPolygon))
         {
@@ -79,6 +87,9 @@ public class PlaceMultipleObjectsOnPlaneNewInputSystem : MonoBehaviour
 
             // Instantiated the prefab.
             spawnedObject = Instantiate(placedPrefab, hitPose.position, hitPose.rotation);
+
+            // Lo hacemos "clickeable" (anade ClickableModel y un collider si no lo tiene).
+            ClickableModel.EnsureOn(spawnedObject);
 
             // To make the spawned object always look at the camera. Delete if not needed.
             Vector3 lookPos = Camera.main.transform.position - spawnedObject.transform.position;
