@@ -1,0 +1,1042 @@
+# MTL file - created by a modified js OBJExporter
+
+newmtl CentralGate
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd CentralGate.png
+
+newmtl Railings1
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Railings1.png
+
+newmtl Google_Earth_Snapshot_1
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Pccns 1-1
+Prfl 0.5
+Pior 1.5
+Pshc 0 0 0
+Pshr 1
+Psi 1
+Psc 1 1 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Google_Earth_Snapshot_1.png
+map_Psim specularIntensityMap3.png
+
+newmtl Buckingham
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Pccns 1-1
+Prfl 0.5
+Pior 1.5
+Pshc 0 0 0
+Pshr 1
+Psi 1
+Psc 1 1 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Buckingham.png
+map_Psim specularIntensityMap4.png
+
+newmtl Concrete_Block_8x8_Gray
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Concrete_Block_8x8_Gray.png
+
+newmtl 23532003_06bbe14ac6_o
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 23532003_06bbe14ac6_o.png
+map_Pm metalnessMap6.png
+map_Pr metalnessMap6.png
+map_Ka metalnessMap6.png
+
+newmtl 23532003_06bbe14ac6_o_2
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 23532003_06bbe14ac6_o_2.png
+
+newmtl material_0
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+
+newmtl material
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.8381893249610681 0.8489797784848709 0.9063331834449994
+Ke 0 0 0
+
+newmtl Buckingham4
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Buckingham4.png
+
+newmtl 5564890707_dcdec400c6_o2
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Pccns 1-1
+Prfl 0.5
+Pior 1.5
+Pshc 0 0 0
+Pshr 1
+Psi 1
+Psc 1 1 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2.png
+map_Psim specularIntensityMap11.png
+
+newmtl 5564890707_dcdec400c6_o2_3
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_3.png
+
+newmtl 5564890707_dcdec400c6_o2_4
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_4.png
+
+newmtl 5564890707_dcdec400c6_o2_5
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_5.png
+
+newmtl 5564890707_dcdec400c6_o2_6
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_6.png
+
+newmtl 5564890707_dcdec400c6_o2_7
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_7.png
+
+newmtl 5564890707_dcdec400c6_o2_8
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_8.png
+
+newmtl 5564890707_dcdec400c6_o2_9
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_9.png
+
+newmtl 5564890707_dcdec400c6_o2_10
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Pccns 1-1
+Prfl 0.5
+Pior 1.5
+Pshc 0 0 0
+Pshr 1
+Psi 1
+Psc 1 1 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_10.png
+map_Psim specularIntensityMap19.png
+
+newmtl 5564890707_dcdec400c6_o2_11
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_11.png
+
+newmtl 5564890707_dcdec400c6_o2_12
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_12.png
+
+newmtl 5564890707_dcdec400c6_o2_13
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_13.png
+
+newmtl 5564890707_dcdec400c6_o2_14
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_14.png
+
+newmtl 5564890707_dcdec400c6_o2_15
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_15.png
+
+newmtl 5564890707_dcdec400c6_o2_16
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_16.png
+
+newmtl 5564890707_dcdec400c6_o2_17
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_17.png
+
+newmtl 5564890707_dcdec400c6_o2_18
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_18.png
+
+newmtl 5564890707_dcdec400c6_o2_19
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_19.png
+
+newmtl 5564890707_dcdec400c6_o2_20
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Pccns 1-1
+Prfl 0.5
+Pior 1.5
+Pshc 0 0 0
+Pshr 1
+Psi 1
+Psc 1 1 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_20.png
+map_Psim specularIntensityMap11.png
+
+newmtl 5564890707_dcdec400c6_o2_21
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_21.png
+
+newmtl 5564890707_dcdec400c6_o2_22
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_22.png
+
+newmtl 5564890707_dcdec400c6_o2_23
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_23.png
+
+newmtl 5564890707_dcdec400c6_o2_24
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_24.png
+
+newmtl 5564890707_dcdec400c6_o2_25
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_25.png
+
+newmtl 5564890707_dcdec400c6_o2_26
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_26.png
+
+newmtl 5564890707_dcdec400c6_o2_27
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 5564890707_dcdec400c6_o2_27.png
+
+newmtl Cladding_Stucco_White
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Cladding_Stucco_White.png
+
+newmtl Buckingham3
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Pccns 1-1
+Prfl 0.5
+Pior 1.5
+Pshc 0 0 0
+Pshr 1
+Psi 1
+Psc 1 1 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Buckingham3.png
+map_Psim specularIntensityMap4.png
+
+newmtl Buckingham3_28
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Buckingham3_28.png
+
+newmtl Buckingham3_29
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Buckingham3_29.png
+
+newmtl Buckingham3_30
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Pccns 1-1
+Prfl 0.5
+Pior 1.5
+Pshc 0 0 0
+Pshr 1
+Psi 1
+Psc 1 1 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Buckingham3_30.png
+map_Psim specularIntensityMap4.png
+
+newmtl Buckingham3_31
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Buckingham3_31.png
+
+newmtl british-flag
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd british-flag.png
+
+newmtl 23532003_06bbe14ac6_o_32
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 23532003_06bbe14ac6_o_32.png
+
+newmtl Google_Earth_Snapshot_1_0
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Pccns 1-1
+Prfl 0.5
+Pior 1.5
+Pshc 0 0 0
+Pshr 1
+Psi 1
+Psc 1 1 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Google_Earth_Snapshot_1_0.png
+map_Psim specularIntensityMap3.png
+
+newmtl 23532003_06bbe14ac6_o_33
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 23532003_06bbe14ac6_o_33.png
+
+newmtl 23532003_06bbe14ac6_o_34
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 23532003_06bbe14ac6_o_34.png
+
+newmtl 23532003_06bbe14ac6_o_35
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd 23532003_06bbe14ac6_o_35.png
+
+newmtl LightGray
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.8338217543419658 0.8338217543419658 0.8338217543419658
+Ke 0 0 0
+
+newmtl 96_96_96
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.6472257618232552 0.6472257618232552 0.6472257618232552
+Ke 0 0 0
+
+newmtl Beige_1
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9199424045065682 0.876223940636763 0.7764703781380656
+Ke 0 0 0
+
+newmtl Color_B24
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.4845349934378071 0.40620600011447383 0.3775145078182395
+Ke 0 0 0
+
+newmtl 0135_DarkGray
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.599233476078613 0.599233476078613 0.599233476078613
+Ke 0 0 0
+
+newmtl jean_blue
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.41165197325324704 0.46648280279324755 0.5457229639271106
+Ke 0 0 0
+
+newmtl Charcoal
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.40620600011447383 0.40620600011447383 0.40620600011447383
+Ke 0 0 0
+
+newmtl Google_Earth_Snapshot
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Pccns 1-1
+Prfl 0.5
+Pior 1.5
+Pshc 0 0 0
+Pshr 1
+Psi 1
+Psc 1 1 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Google_Earth_Snapshot.png
+map_Psim specularIntensityMap3.png
+
+newmtl Kerb
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Kerb.png
+
+newmtl Railings2
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Railings2.png
+
+newmtl Pillar1
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Pillar1.png
+
+newmtl UnicornShield
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd UnicornShield.png
+
+newmtl Unicorn
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Unicorn.png
+
+newmtl Gates1
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Gates1.png
+
+newmtl Lion
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Lion.png
+
+newmtl Pillar2
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Pillar2.png
+
+newmtl Pillar3
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Pillar3.png
+
+newmtl StoneFish
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd StoneFish.png
+
+newmtl LampStandardBase1
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd LampStandardBase1.png
+
+newmtl LampBottom
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd LampBottom.png
+
+newmtl LampCrown
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd LampCrown.png
+
+newmtl LampInner
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd LampInner.png
+
+newmtl LampTop
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd LampTop.png
+
+newmtl Lamp
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Lamp.png
+
+newmtl LampStandard2
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd LampStandard2.png
+
+newmtl LampStandard
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd LampStandard.png
+
+newmtl Gates2
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Gates2.png
+
+newmtl Gates3
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Gates3.png
+
+newmtl Pillar5
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Pillar5.png
+
+newmtl Pillar4
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Pillar4.png
+
+newmtl material_78
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd material_78.png
+
+newmtl Pillar6
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Pillar6.png
+
+newmtl Pillar7
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Pillar7.png
+
+newmtl CentralGatePillar1
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd CentralGatePillar1.png
+
+newmtl Chest1
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Chest1.png
+
+newmtl LampStandard3
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd LampStandard3.png
+
+newmtl Vine
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Vine.png
+
+newmtl ScrollSide
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd ScrollSide.png
+
+newmtl Scroll-EdgeOpt
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Scroll-EdgeOpt.png
+
+newmtl Ornament1
+Tr 0.0000
+illum 1
+Pr 0.6
+Pds 1
+Pl 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0
+map_Kd Ornament1.png
+
+newmtl edge_color163163163255
+Tr 0.0000
+illum 1
+Ka 1 1 1
+Kd 0.9999999999999999 0.9999999999999999 0.9999999999999999
+Ke 0 0 0

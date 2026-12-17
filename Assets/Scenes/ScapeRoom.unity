@@ -235,6 +235,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameUI
   mainMenuScene: MainMenu
+  snailSprite: {fileID: -1184322043, guid: c3d117a57505437439742cda6ff3c39a, type: 3}
 --- !u!4 &129173817
 Transform:
   m_ObjectHideFlags: 0
@@ -754,7 +755,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9f66e6af8c136f84dab8f1e452bd589d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlaceMultipleObjectsOnPlaneNewInputSystem
-  placedPrefab: {fileID: 7811480056683845463, guid: 87c4c6f1b633ddb44a89f56ae6e88cd1, type: 3}
+  monuments:
+  - {fileID: 11400000, guid: c6182a50dfed5e14397b808892bc30d8, type: 2}
+  - {fileID: 11400000, guid: 3ab7ca5edca2d674e8065013944a6927, type: 2}
+  - {fileID: 11400000, guid: 50895047b5e0b574b896147fc7d20b8a, type: 2}
 --- !u!1 &2081207254
 GameObject:
   m_ObjectHideFlags: 0

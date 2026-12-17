@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1628b6dddfa46442b648a6a84361f8c, type: 3}
+  m_Name: londonEye
+  m_EditorClassIdentifier: Assembly-CSharp::MonumentData
+  monumentName: London eye
+  prefab: {fileID: 3780524747539204081, guid: 95da16de0578e8240bef5ea724e202d3, type: 3}
+  explanationEnglish: This is the London Eye, a giant Ferris wheel next to the river
+    in London that opened in the year 2000. It has 32 glass capsules that spin very
+    slowly so people can ride inside. When you reach the very top, you can see the
+    whole city from way up high!
+  explanationSpanish: "Este es el London Eye, una noria gigante junto al r\xEDo en
+    Londres que se inaugur\xF3 en el a\xF1o 2000. Tiene 32 c\xE1psulas de cristal
+    que giran muy despacito para que la gente pueda subir dentro. \xA1Cuando llegas
+    hasta lo m\xE1s alto, puedes ver toda la ciudad desde las alturas!"
+  questions:
+  - In which monument you can see the whole city?
+  - Which one spins around?

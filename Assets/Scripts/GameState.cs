@@ -1,11 +1,17 @@
 /// <summary>
-/// Estados posibles de la escena del Scape Room.
+/// Estados de la escena ScapeRoom.
 /// </summary>
 public enum GameState
 {
-    /// <summary>El jugador coloca modelos sobre los planos detectados.</summary>
+    /// <summary>Modo edición: se colocan los monumentos sobre los planos.</summary>
     Placing,
 
-    /// <summary>El jugador toca en pantalla para encontrar los modelos y sumar puntos.</summary>
-    Playing
+    /// <summary>Modo estudio: se toca un monumento y el caracol lo explica.</summary>
+    Studying,
+
+    /// <summary>Modo juego: preguntas que se responden tocando un monumento.</summary>
+    Quiz,
+
+    /// <summary>Ya no quedan preguntas.</summary>
+    Finished
 }

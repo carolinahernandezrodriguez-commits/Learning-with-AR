@@ -1,33 +1,23 @@
 using UnityEngine;
 
 /// <summary>
-/// Marca un modelo colocado como "clickeable" durante el estado Jugando.
-/// Se añade automáticamente al instanciar el modelo (ver el script de colocación).
+/// Identifica un monumento colocado en la escena y permite tocarlo.
+/// Se añade automáticamente al instanciarlo.
 /// </summary>
 public class ClickableModel : MonoBehaviour
 {
-    [SerializeField]
-    [Tooltip("Puntos que se ganan al tocar este modelo.")]
-    private int points = 1;
-
-    /// <summary>Puntos que otorga este modelo.</summary>
-    public int Points => points;
-
-    /// <summary>Llamado cuando el jugador toca el modelo.</summary>
-    public void OnHit()
-    {
-        // De momento el modelo desaparece para no poder repetir puntos sobre él.
-        Destroy(gameObject);
-    }
+    /// <summary>Datos del monumento que representa este objeto.</summary>
+    public MonumentData Data { get; private set; }
 
     /// <summary>
-    /// Asegura que el objeto tenga ClickableModel y un Collider para poder tocarlo.
-    /// Si el modelo no trae collider, crea un BoxCollider que lo envuelve.
+    /// Añade ClickableModel y, si el modelo no tiene collider, un BoxCollider que lo envuelve.
+    /// Llamar antes de girar el objeto, para que la caja se ajuste bien.
     /// </summary>
-    public static ClickableModel EnsureOn(GameObject target)
+    public static ClickableModel EnsureOn(GameObject target, MonumentData data)
     {
         var clickable = target.GetComponent<ClickableModel>();
         if (clickable == null) clickable = target.AddComponent<ClickableModel>();
+        clickable.Data = data;
 
         if (target.GetComponentInChildren<Collider>() == null)
             AddBoundsCollider(target);

@@ -2,15 +2,11 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 /// <summary>
-/// En estado Jugando detecta los toques en pantalla:
-/// - Si tocas un modelo: +1 punto.
-/// - Si tocas otra cosa (que no sea UI): -1 punto, sin bajar de 0.
+/// Detecta toques sobre los monumentos y avisa al gestor.
+/// Tocar fuera de un monumento no hace nada.
 /// </summary>
 public class ModelTapDetector : MonoBehaviour
 {
-    private const int HitPoints = 1;
-    private const int MissPoints = -1;
-
     private InputAction pressAction;
 
     private void Awake()
@@ -32,9 +28,9 @@ public class ModelTapDetector : MonoBehaviour
     private void OnTap(Vector2 screenPosition)
     {
         var manager = ScapeGameManager.Instance;
-        if (manager == null || manager.State != GameState.Playing) return;
+        if (manager == null) return;
 
-        // Los toques sobre botones no cuentan.
+        // Los toques sobre botones o el bocadillo no cuentan.
         if (UIHelper.IsPointerOverUI(screenPosition)) return;
 
         Camera cam = Camera.main;
@@ -42,16 +38,6 @@ public class ModelTapDetector : MonoBehaviour
 
         Ray ray = cam.ScreenPointToRay(screenPosition);
         if (Physics.Raycast(ray, out RaycastHit hit))
-        {
-            var model = hit.collider.GetComponentInParent<ClickableModel>();
-            if (model != null)
-            {
-                manager.AddPoints(model.Points * HitPoints);
-                model.OnHit();
-                return;
-            }
-        }
-
-        manager.AddPoints(MissPoints);
+            manager.TapMonument(hit.collider.GetComponentInParent<ClickableModel>());
     }
 }
